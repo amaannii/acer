@@ -1,0 +1,251 @@
+body{
+    margin: 0%;
+}
+/* GENERAL RESET */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* -------------- SECTION 1 ------------------ */
+#section1 {
+  height: 45px;
+  width: 100%;
+  background-color: #333;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  justify-content: space-between;
+}
+
+#icon1 {
+  height: 28px;
+}
+
+#ptag1 {
+  color: white;
+  font-size: 14px;
+}
+
+#p2 {
+  color: white;
+  font-weight: bold;
+}
+
+/* Right icons */
+.img1 {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.img1 img {
+  height: 20px;
+}
+
+/* MOBILE SECTION 1 FIX */
+@media (max-width: 600px) {
+  #p2 { display: none; }
+}
+
+/* -------------- SECTION 2 ------------------ */
+
+#section2 {
+  height: auto;
+  width: 100%;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#s2-div {
+  display: flex;
+  align-items: center;
+  width: auto;
+}
+
+#s2-div2 {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.s2-img3 {
+  font-size: 20px;
+  list-style: none;
+  cursor: pointer;
+}
+
+#s2-img4 {
+  height: 22px;
+}
+
+/* MOBILE SECTION 2 */
+@media (max-width: 768px) {
+  #s2-div2 {
+    display: none;
+  }
+}
+
+/* -------------- SECTION 3 (HERO IMAGE) -------------- */
+#section3 {
+  width: 100%;
+  height: auto;
+}
+
+#s3-img1 {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: cover;
+}
+
+/* -------------- SECTION 4 (3 IMAGES GRID) ------------ */
+
+#s2-h1 {
+  text-align: center;
+  font-weight: 600;
+  font-size: 38px;
+  padding-top: 30px;
+}
+
+#div3 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 20px 0;
+}
+
+.div3img {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+}
+
+.div3p {
+  font-size: 16px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.div3p:hover {
+  color: #222;
+  font-weight: bold;
+}
+
+/* ---------------- SECTION 5 --------------------- */
+
+#div34 {
+  width: 100%;
+  padding: 30px 0;
+}
+
+#div3h2 {
+  font-size: 32px;
+  text-align: center;
+}
+
+.pics {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  height: auto;
+  padding: 20px;
+}
+
+.div3img2 {
+  width: 280px;
+  height: auto;
+}
+
+/* ----------------- TEXT BLOCKS ----------------- */
+
+.h2div3 {
+  font-size: 20px;
+}
+
+.p3 {
+  width: 260px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Green Price */
+.h22 {
+  font-size: 16px;
+  color: #40810c;
+  margin-top: 10px;
+}
+
+/* ---------------- BUTTON ------------------- */
+
+#button1 {
+  background-color: #f8f8f8;
+  width: 100%;
+  text-align: center;
+  padding: 10px 0;
+}
+
+#bb {
+  border: none;
+  background: none;
+  font-size: 18px;
+}
+
+/* ---------------- FOOTER ---------------------- */
+
+.section4 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #EFEEEE;
+  padding: 40px 20px;
+}
+
+.s5-2 {
+  font-size: 18px;
+  padding: 6px 0;
+}
+
+.s5-2:hover {
+  text-decoration: underline;
+}
+
+#s5-1,
+#s5-11,
+#s5-111,
+#s5-1111 {
+  width: 280px;
+}
+
+/* --------------- SECTION 6 --------------------- */
+
+.section6 {
+  background-color: #EFEEEE;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+#logo66 {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.logo6 {
+  height: 30px;
+}
+
+#h16 {
+  font-size: 14px;
+}
+
+#imgg6 {
+  height: 18px;
+}
